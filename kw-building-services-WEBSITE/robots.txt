@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.kwbuildingservices.co.uk/sitemap.xml
